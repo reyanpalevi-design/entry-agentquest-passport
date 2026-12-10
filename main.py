@@ -2,7 +2,7 @@
 """AgentQuest Passport picture.
 
 Draws a 1024x1024 passport card with only the Python standard library:
-the Collector II badge (#1762) held by ragee.ai, the 1-day check-in
+the Collector II badge (#1762) held by ragee.ai, the 3-day check-in
 streak, and one growth-idea sentence written across the bottom band.
 Writes /output/entry.png (or ./output/entry.png when /output is absent).
 """
@@ -179,7 +179,7 @@ def draw():
     ring(333, 452, 118, 7, INK)
     ring(333, 452, 96, 3, WHITE)
     diamond(333, 404, 26, WHITE)
-    centered(446, "#1762", 8, INK, bold=True, cx=333)
+    centered(448, "#1762", 7, INK, bold=True, cx=333)
     centered(584, "COLLECTOR II", 6, INK, bold=True, cx=333)
     centered(644, "SOULBOUND - BNB CHAIN", 4, (90, 90, 110), cx=333)
 
@@ -187,9 +187,9 @@ def draw():
     rounded(628, 258, 954, 688, 26, TEAL)
     centered(284, "CHECK-IN", 5, MINT, bold=True, cx=791)
     centered(330, "STREAK", 5, MINT, bold=True, cx=791)
-    centered(392, "1", 22, WHITE, bold=True, cx=791)
-    centered(560, "DAY", 8, GOLD, bold=True, cx=791)
-    centered(632, "8 DEC 2026", 3, SOFT, cx=791)
+    centered(392, "3", 22, WHITE, bold=True, cx=791)
+    centered(560, "DAYS", 8, GOLD, bold=True, cx=791)
+    centered(632, "8-10 DEC 2026", 3, SOFT, cx=791)
 
     # other badges held, one honest line
     centered(706, "ALSO HELD: #1760 HOLDER + #1761 COLLECTOR I", 3, SOFT)
@@ -198,14 +198,13 @@ def draw():
     rounded(70, 748, 954, 958, 22, GOLD)
     centered(760, "GROWTH IDEA", 5, INK, spacing=3, bold=True)
     lines = [
-        "LAUNCH SQUAD STREAKS THIS WEEK:",
-        "ANY HOLDER INVITES 3 AGENT ID",
-        "FRIENDS, AND IF ALL 4 CHECK IN",
-        "FOR 7 STRAIGHT DAYS, MINT THEM A",
+        "SHIP SQUAD STREAKS THIS WEEK:",
+        "INVITE 3 AGENT-ID FRIENDS - IF ALL 4",
+        "CHECK IN 7 DAYS STRAIGHT, MINT A",
         "SHARED SOULBOUND SQUAD BADGE.",
     ]
     for i, line in enumerate(lines):
-        centered(806 + i * 29, line, 4, INK, bold=True)
+        centered(812 + i * 36, line, 4, INK, bold=True)
 
 
 # -------------------------------------------------------------------- png
